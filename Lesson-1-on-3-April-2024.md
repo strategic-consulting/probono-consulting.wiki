@@ -1,5 +1,3 @@
-# Lesson 1 ‐ 3 April 2024
-
 Hello Aunt Jes,
 
 ## Here are all the words from our first lesson
