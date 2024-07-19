@@ -5,7 +5,7 @@ Hello Aunt Jes,
 Here are all the words from our first lesson
 
 
-
+**appearance** (uiterlijk):
 
 bald = kaal
 
