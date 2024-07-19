@@ -55,20 +55,7 @@ grocery store = kruidenier
 convenience store
 
 when I returned, I had lunch
-***
 
-jigsaw (UK) = puzzle (US)
-
-game = spelletje
-
-get many points in a game
-
-used up
-
-points
-
-score
-***
 butter
 
 some cheese
@@ -88,9 +75,22 @@ a slice of bread
 spread jam
 
 knife
-
-scissors (schaar)
 ***
+
+jigsaw (UK) = puzzle (US)
+
+game = spelletje
+
+get many points in a game
+
+used up
+
+points
+
+score
+***
+scissors (schaar)
+
 trousers = broek // pants = amerikaans
 ***
 I watch television
