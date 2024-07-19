@@ -2,7 +2,9 @@
 
 Hello Aunt Jes,
 
-Here are the words from our first lesson
+Here are all the words from our first lesson
+
+
 
 
 bald = kaal
