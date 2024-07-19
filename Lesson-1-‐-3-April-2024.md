@@ -1,7 +1,9 @@
+# Lesson 1 ‐ 3 April 2024
+
 Hello Aunt Jes,
 
-Here are the words from our lesson
-***
+Here are the words from our first lesson
+
 
 bald = kaal
 
