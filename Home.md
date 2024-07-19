@@ -1,1 +1,1 @@
-Welcome to the probono-consulting wiki!
+Hier zijn de Engelse lessen!
