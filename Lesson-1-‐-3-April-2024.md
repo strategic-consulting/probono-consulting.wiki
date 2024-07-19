@@ -1,3 +1,8 @@
+Hello Aunt Jes,
+
+Here are the words from our lesson
+***
+
 bald = kaal
 
 sleek hair = recht haar
