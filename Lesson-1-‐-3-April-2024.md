@@ -2,10 +2,10 @@
 
 Hello Aunt Jes,
 
-Here are all the words from our first lesson
+## Here are all the words from our first lesson
 
 
-**appearance** (uiterlijk):
+appearance (uiterlijk):
 
 bald = kaal
 
