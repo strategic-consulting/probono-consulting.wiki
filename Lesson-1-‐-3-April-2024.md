@@ -124,6 +124,7 @@ time flies when you're having fun
 time = de tijd 
 
 ***
+## Some homework
 **Watch this short video:**
 Dit kort filmje over dagelijkse dingen is echt goed - https://www.youtube.com/watch?v=M4FMEmlOqTM
 
@@ -131,6 +132,6 @@ Dit kort filmje over dagelijkse dingen is echt goed - https://www.youtube.com/wa
 https://www.collinsdictionary.com/
 
 
-This is the end of lesson 1
+**This is the end of lesson 1**
 
-Catherine
+**Catherine**
