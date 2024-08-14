@@ -1,11 +1,5 @@
 you're = you are
 
-could = kunnen
-
-should = moeten
-
-would = zouden
-
 ***
 a cloud = een wolk 
 
@@ -30,8 +24,6 @@ nursery = 1. creche (kinderen) 2. tuincentrum, kwijkerij
 A friend who has had an operation
 
 girlfriend 1. vrouwelijke vriendin 2. lief
-
-* My dad said to my mother "Honey"
 
 pet name = koosnaampje
 
@@ -85,18 +77,29 @@ habit - gewoonte
 
 I am eating = ik ben aan het eten
 
-I will eat ice cream
-
 I will .... = in de toekonst
+
+* I will eat ice cream tomorrow.
+* I will buy a new book when I go into town.
 
 to want = willen
 * I want ice cream 
 * I want to eat ice cream
 * I want to buy a new book
 
-I would buy a new book if I had the money
-She told me I should buy a new book because the old one is dirty
-I will buy a new book when I go into town
-I must buy a new book before I go to my course
+would = zou/zouden
+* I would buy a new book if I had the money.
+* I would like to go for a walk but it is raining. 
+
+should = zou moeten of zou beter... 
+* She told me I should buy a new book because the old one is dirty.
+* I should clean my home but I am lazy. 
+
+must = moeten 
+* I must buy a new book before I go to my course.
+
+could = zou kunnen
+* I could read a book tonight but I'm too tired. 
+* Could you buy me a book?
 
 You did very well today!! 
