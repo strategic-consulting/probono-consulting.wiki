@@ -62,16 +62,16 @@ curse = vervloeking
 
 course = cursus
 ***
-Have you read the paper today.
+Have you read the paper today?
 
 question mark = vraagteken
 
 I don't do that.
 
-habit - gewoonte
-* I eat chocolate every day
-* I work every day
-* I run every week
+habit = gewoonte
+* I eat chocolate every day.
+* I work every day.
+* I run every week.
 
 ***
 
@@ -83,9 +83,9 @@ I will .... = in de toekonst
 * I will buy a new book when I go into town.
 
 to want = willen
-* I want ice cream 
-* I want to eat ice cream
-* I want to buy a new book
+* I want ice cream.
+* I want to eat ice cream.
+* I want to buy a new book.
 
 would = zou/zouden
 * I would buy a new book if I had the money.
