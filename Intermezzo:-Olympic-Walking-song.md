@@ -29,7 +29,7 @@ Walking to school all these years ago, little did they know that I would go pro.
 
 * pro = professioneel
 
-As I walk along the track, I look into the crowd, I see my mother and my father - they are in no way proud.
+As I walk along the track, I look into the crowd. I see my mother and my father - they are in no way proud.
 * track = renbaan, route
 * as I walk along the track = terwijl ik langs de route wandel
 * crowd = menigte, toeschouwers
