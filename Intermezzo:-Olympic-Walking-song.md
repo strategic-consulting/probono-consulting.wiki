@@ -21,11 +21,9 @@ Olympic walking, speed walking = snelwandelen
 to run = lopen
 ***
 
-If you go too fast, it is consider a run.
+If you go too fast, it is consider a run. You know you're doing it right if you are not having any fun.
 
 * to consider = beschouwen
-
-You know you're doing it right if you are not having any fun.
 
 Walking to school all these years ago, little did they know that I would go pro. 
 
