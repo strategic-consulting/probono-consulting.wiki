@@ -14,7 +14,7 @@ nicknames can be used to tease (= plagen) someone
 a comedy foil = the serious person in a comedy group
 
 to hog something = iets helemaal voor u nemen
-* You are hogging the entire sofa and I need to sit on the floor. 
+* You are hogging the entire sofa and I have to sit on the floor. 
 
 Olympic walking, speed walking = snelwandelen 
 
