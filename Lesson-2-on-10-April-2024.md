@@ -94,6 +94,7 @@ would = zou/zouden
 should = zou moeten of zou beter... 
 * She told me I should buy a new book because the old one is dirty.
 * I should clean my home but I am lazy. 
+* I should read a book for my course tonight but I'm too tired. 
 
 must = moeten 
 * I must buy a new book before I go to my course.
@@ -102,6 +103,8 @@ must = moeten
 
 could = zou kunnen
 * I could read a book tonight but I'm too tired. 
+(vergelijk met: 
+I **should** read a book for my course tonight but I'm too tired. (zou moeten))
 * Could you buy me a book?
 
 You did very well today!! 
