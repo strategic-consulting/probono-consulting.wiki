@@ -97,6 +97,8 @@ should = zou moeten of zou beter...
 
 must = moeten 
 * I must buy a new book before I go to my course.
+* You must not play with fire. 
+* You must not play with matchsticks/matches (stekjes).
 
 could = zou kunnen
 * I could read a book tonight but I'm too tired. 
