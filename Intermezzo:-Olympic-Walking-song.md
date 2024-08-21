@@ -27,7 +27,7 @@ If you go too fast, it is consider a run. You know you're doing it right if you 
 
 Walking to school all these years ago, little did they know that I would go pro. 
 
-pro = professioneel
+* pro = professioneel
 
 As I walk along the track, I look into the crowd, I see my mother and my father - they are in no way proud.
 * track = renbaan, route
