@@ -1,27 +1,49 @@
-**Song by Foil, Arms and Hog**
+# **Song by Foil, Arms and Hog**
 
-You can see the vido at https://www.youtube.com/watch?v=_ohrgUO84U8
+**You can watch the video at** [https://www.youtube.com/watch?v=_ohrgUO84U8](https://www.youtube.com/watch?v=_ohrgUO84U8)
 
 
 Foil, Arms and Hog - these are nicknames
+
 a nickname = een bijnaam
-to tease = plagen
-a comedy foil = the serious person in a comedy
-to hog something = allemaal voor u nemen
+
+nicknames can be used to tease (= plagen) someone
+
+***
+
+a comedy foil = the serious person in a comedy group
+
+to hog something = iets helemaal voor u nemen
+* You are hogging the entire sofa and I need to sit on the floor. 
+
 Olympic walking, speed walking = snelwandelen 
+
 to run = lopen
-if you go too fast, it is consider a run 
-to consider= beschouwen
+***
+
+If you go too fast, it is consider a run 
+
+* to consider = beschouwen
+
 You know you're doing it right if you are not having any fun
-walking to school all these years ago
-little did they know that I would go pro (pro - professioneel)
-As I walk along the track (= route) (terwijl ik lans de route aan het wandelen ben), 
-I look  into the crowd (de menigte, toeschouwers)
-I see my mother and my father - they are in no way proud (trots)
-When I say Olympic champ (champion) all the ladies gather around
-to gather around = round staan 
-and when they ask which sport
-I developed this walk when I was three walking to the bathroom holding in a pee (een plasje ophouden)
+
+Walking to school all these years ago, little did they know that I would go pro (pro - professioneel)
+
+As I walk along the track,  
+* track = renbaan, route
+* = terwijl ik langs de route aan het wandelen ben
+
+I look  into the crowd, I see my mother and my father - they are in no way proud 
+* crowd = menigte, toeschouwers
+* proud = trots
+
+When I say Olympic champ all the ladies gather around and when they ask which sport ...
+* champ = champion
+* to gather around = round staan 
+
+I developed this walk when I was three, walking to the bathroom holding in a pee 
+* holding in a pee = een plasje ophouden
+
 We were due to be married (= we gingen trouwen, we waren gepland van te trouwen),  
 but I said no
 cuz = because (omdat)
