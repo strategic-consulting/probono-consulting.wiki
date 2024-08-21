@@ -1,4 +1,4 @@
-Complete the following sentences. ** Write the completed sentence in your notebook. **
+Complete the following sentences. **Write the completed sentence in your notebook.**
 
 You can do it!
 
